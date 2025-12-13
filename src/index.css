@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f7fd;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1440px;
+  height: 100vh;
+  background-image: url("/src/assets/bg.png");
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 1440px auto;
+  opacity: 0.35;
+  z-index: -1;
+  overflow-x: hidden;
+}

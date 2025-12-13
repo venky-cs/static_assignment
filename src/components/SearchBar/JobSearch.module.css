@@ -1,0 +1,151 @@
+.job {
+  width: 100%;
+  padding: 120px 24px 40px;
+}
+
+.grid {
+  max-width: 1350px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 7fr 3fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.title {
+  font-family: "Poppins", sans-serif;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 117%;
+  margin-top: 8px;
+
+  background: linear-gradient(90deg, #864eff, #502f99);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 160%;
+  color: #051f24;
+  font-family: "Poppins", sans-serif;
+}
+
+.searchWrapper {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.searchBar {
+  width: 86%;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 999px;
+  box-shadow: 0 4px 19px rgba(69, 25, 131, 0.12);
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 16px 24px;
+}
+
+.field {
+  flex: 1 1 220px;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2d2d2d;
+}
+
+.field input {
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #424242;
+}
+
+.divider {
+  width: 1px;
+  height: 25px;
+  background: rgba(66, 66, 66, 0.4);
+}
+
+.searchBtn {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  background: linear-gradient(90deg, #864eff, #502f99);
+  color: #ffffff;
+}
+
+.note {
+  width: 65%;
+  margin-top: 8px;
+  font-size: 13px;
+  font-style: italic;
+  color: #7b7b7b;
+  text-align: right;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+}
+
+.right img {
+  width: 330px;
+  height: 240px;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .searchBar,
+  .note {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .searchBar {
+    flex-wrap: wrap;
+    border-radius: 24px;
+  }
+
+  .divider {
+    display: none;
+  }
+}

@@ -1,0 +1,23 @@
+.app-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  position: relative;
+}
+.page-wrapper {
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1280px) {
+  .page-wrapper {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page-wrapper {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+}

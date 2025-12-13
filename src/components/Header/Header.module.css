@@ -1,0 +1,170 @@
+.header {
+  position: relative;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.container {
+  border-radius: 999px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  padding: 8px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo {
+  height: 28px;
+}
+
+.navDesktop {
+  display: flex;
+  gap: 36px;
+}
+
+.navItem {
+  cursor: pointer;
+}
+
+.navLink {
+  position: relative;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #7b7b7b;
+}
+
+.underline {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: #1b1b1b;
+}
+
+.navLink:hover .underline {
+  width: 100%;
+}
+
+.active .underline {
+  width: 100%;
+}
+
+.cta {
+  height: 52px;
+  padding: 18px;
+  border-radius: 44px;
+  border: 1px solid #2b1845;
+  background: transparent;
+  cursor: pointer;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2b1845;
+}
+
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .mobileMenu {
+    display: none;
+  }
+  .navDesktop {
+    display: none;
+  }
+
+  .cta {
+    display: none;
+  }
+
+  .menuBtn {
+    display: block;
+  }
+}
+
+.mobileMenu {
+  position: absolute;
+  top: 80px;
+  left: 16px;
+  right: 16px;
+
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  animation: slideDown 0.25s ease-out;
+  z-index: 998;
+}
+
+.mobileLink {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #7b7b7b;
+  text-decoration: none;
+
+  padding: 10px 6px;
+  border-radius: 8px;
+
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.mobileLink:hover {
+  background: #f4eeff;
+  color: #2b1845;
+}
+
+.mobileActive {
+  color: #2b1845;
+  font-weight: 500;
+}
+
+.mobileCta {
+  margin-top: 10px;
+  height: 48px;
+  border-radius: 30px;
+  border: 1px solid #2b1845;
+  background: #f4eeff;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2b1845;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mobileCta:hover {
+  background: #e8dcff;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
