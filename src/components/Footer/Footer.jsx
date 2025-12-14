@@ -1,4 +1,11 @@
 import styles from "./Footer.module.css";
+import energyImg from "../../assets/energy_bg.png";
+import constructionImg from "../../assets/construction_bg.png";
+import lifeScienceImg from "../../assets/lifeScience_bg.png";
+import healthcareImg from "../../assets/healthcare_bg.png";
+import financeImg from "../../assets/finance_bg.png";
+import technologyImg from "../../assets/technology_bg.png";
+import vectorImg from "../../assets/vector_bg.png";
 
 export default function Footer() {
   return (
@@ -17,16 +24,18 @@ export default function Footer() {
         </p>
 
         <div className={styles.sectors}>
-          <Sector label="Energy" />
-          <Sector label="Construction" />
-          <Sector label="Life Sciences" />
-          <Sector label="Healthcare" />
-          <Sector label="Finance" />
-          <Sector label="IT & Technology" />
+          <Sector label="Energy" icon={energyImg} />
+          <Sector label="Construction" icon={constructionImg} />
+          <Sector label="Life Sciences" icon={lifeScienceImg} />
+          <Sector label="Healthcare" icon={healthcareImg} />
+          <Sector label="Finance" icon={financeImg} />
+          <Sector label="IT & Technology" icon={technologyImg} />
         </div>
 
         <div className={styles.highlight}>
-          <span>✨</span>
+          <span className={styles.vectorImg}>
+            <img src={vectorImg} alt="vector icon" />
+          </span>
           <p>
             With avua, you'll receive{" "}
             <strong>
@@ -44,10 +53,10 @@ export default function Footer() {
   );
 }
 
-function Sector({ label }) {
+function Sector({ label, icon }) {
   return (
     <div className={styles.sector}>
-      <span className={styles.icon} />
+      <img src={icon} className={styles.icon} alt={`${label} icon`} />
       {label}
     </div>
   );

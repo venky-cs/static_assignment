@@ -1,6 +1,6 @@
 .job {
   width: 100%;
-  padding: 120px 24px 40px;
+  padding: 100px 24px 40px;
 }
 
 .grid {
@@ -101,6 +101,11 @@
   cursor: pointer;
   background: linear-gradient(90deg, #864eff, #502f99);
   color: #ffffff;
+}
+
+.searchImg {
+  width: 16px;
+  height: 16px;
 }
 
 .note {

@@ -5,7 +5,7 @@ export default function JobList() {
   return (
     <section>
       <p className={styles.resultText}>
-        Showing results <strong>(921)</strong> for Product Designer at
+        <strong>Showing results (921)</strong> for Product Designer at
         Manchester
       </p>
 

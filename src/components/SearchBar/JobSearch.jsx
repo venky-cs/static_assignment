@@ -1,5 +1,6 @@
 import styles from "./JobSearch.module.css";
 import jobImg from "../../assets/cv_score.png";
+import searchImg from "../../assets/search.png";
 
 export default function JobSearch() {
   return (
@@ -28,7 +29,11 @@ export default function JobSearch() {
               </div>
 
               <button className={styles.searchBtn} aria-label="Search">
-                🔍
+                <img
+                  className={styles.searchImg}
+                  src={searchImg}
+                  alt="search icon"
+                />
               </button>
             </div>
 

@@ -28,7 +28,7 @@ export default function Filters() {
 
       {/* Keywords */}
       <CollapsibleSection title="Keywords">
-        <input className={styles.input} placeholder="Enter keywords" />
+        <input className={styles.input} placeholder="Enter keywords" disabled />
 
         <div className={styles.chips}>
           <Chip label="Chemical" />
@@ -37,7 +37,7 @@ export default function Filters() {
       </CollapsibleSection>
 
       <CollapsibleSection title="Companies">
-        <input className={styles.input} placeholder="Enter keywords" />
+        <input className={styles.input} placeholder="Enter keywords" disabled />
 
         <div className={styles.chips}>
           <Chip label="Google" />
